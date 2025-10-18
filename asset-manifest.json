@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/PartyDates/static/css/main.2f8367df.css",
+    "main.js": "/PartyDates/static/js/main.afdd3bfd.js",
+    "index.html": "/PartyDates/index.html",
+    "main.2f8367df.css.map": "/PartyDates/static/css/main.2f8367df.css.map",
+    "main.afdd3bfd.js.map": "/PartyDates/static/js/main.afdd3bfd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2f8367df.css",
+    "static/js/main.afdd3bfd.js"
+  ]
+}
